@@ -1,15 +1,14 @@
 ## Hey, I’m Carlo 👋
 
-I’m a product engineer in Munich. I’ve been building iOS apps since 2019. These days I split my time between SwiftUI, UI design and AI research at TUM.
+I’m a product engineer based in Munich. I work directly with customers to understand how they get things done, design interfaces in Figma and build web apps and AI agents in TypeScript.
 
-### Things I’ve built
+### Selected work
 
-- **[Shotlist](https://shotlist.design/)** — Browse real app screens for inspiration, generate UI with AI and export it to Figma.
-- **[Runly](https://apps.apple.com/de/app/marathon-halbmarathon-runly/id6749201015)** — Train for a marathon with Apple Watch, Garmin and Strava.
-- **[ShowUp](https://apps.apple.com/de/app/accountability-partner-showup/id6756323037)** — Check in at the gym and see which friends are working out.
+- **[Shotlist](https://shotlist.design/)** — I designed the components in Figma and built them in React. I also built an MCP server so coding agents can search 10,000+ screens for design references.
+- **costructr** — My team and I replaced 20 spreadsheets with one form that prices a prefab home and generates a PDF quote. I built the quoting interface and demoed new versions to the customer.
+- **Otis** — I connected Claude to eight tools to plan group dinners in iMessage. I wrote automated tests to compare how different models handled last-minute changes, tracking accuracy, latency and cost.
+- **[Runly](https://apps.apple.com/de/app/marathon-halbmarathon-runly/id6749201015)** — I built a marathon training app for iPhone and Apple Watch. Redesigning onboarding raised completion from 61% to 78%.
 
-### Research
-
-I’m studying AI in Society at the Technical University of Munich. My master’s thesis explores how to generate synthetic tables and repair entries that violate constraints.
+I’m also pursuing an **M.Sc. in AI in Society at TUM**. My thesis explores how to generate synthetic tabular data and correct entries that break rules across columns.
 
 [Portfolio](https://carlomaryska.com/) · [App Store](https://apps.apple.com/de/developer/carlo-maryska/id1533641758)
