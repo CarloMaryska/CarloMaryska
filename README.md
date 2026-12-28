@@ -10,5 +10,3 @@ I’m a product engineer based in Munich. I work directly with customers to unde
 - **[Runly](https://apps.apple.com/de/app/marathon-halbmarathon-runly/id6749201015)** — I built a marathon training app for iPhone and Apple Watch. Redesigning onboarding raised completion from 61% to 78%.
 
 I’m also pursuing an **M.Sc. in AI in Society at TUM**. My thesis explores a new architecture in synthetic tabular data generation.
-
-[Portfolio](https://carlomaryska.com/) · [App Store](https://apps.apple.com/de/developer/carlo-maryska/id1533641758)
